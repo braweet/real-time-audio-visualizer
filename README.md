@@ -49,8 +49,8 @@ Visualization (Macroquad)
 Make sure Rust and Cargo are installed.
 
 ```bash
-git clone <repository-url>
-cd sound-visualizer
+git clone https://github.com
+cd real-time-audio-visualizer
 cargo run
 ```
 
